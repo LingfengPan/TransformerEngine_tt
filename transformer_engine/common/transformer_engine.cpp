@@ -306,7 +306,7 @@ class TensorAllocator {
   std::atomic<size_t> size;
   // Allocate at most 20 MB for tensors
   // Should be replaced by virtual memory allocation
-  const size_t MAX_TENSOR_NUM = 20 * 1024 * 1024 / sizeof(Tensor);
+  const size_t MAX_TENSOR_NUM = 40 * 1024 * 1024 / sizeof(Tensor);
   std::vector<uintptr_t> free_list;
   std::vector<Tensor> memory;
   bool debug = false;
